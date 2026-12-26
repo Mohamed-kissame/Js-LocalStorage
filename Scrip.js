@@ -54,6 +54,8 @@ function DeleteLS() {
 
 function ClearLs() {
   localStorage.clear();
+
+  OutputDisplay.textContent = `Success: clear all from localStorage.`;
 }
 
 SaveBtn.addEventListener("click", SaveLS);
