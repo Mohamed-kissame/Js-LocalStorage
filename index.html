@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>LocalStorage Form Layout</title>
+    <link rel="stylesheet" href="style.css" />
+    <script src="Scrip.js" defer></script>
+  </head>
+  <body>
+    <div class="main-container">
+      <div class="block">
+        <h2>User Information</h2>
+        <form id="userForm">
+          <label for="name">Name:</label>
+          <input
+            type="text"
+            id="name"
+            name="name"
+            placeholder="Enter your name"
+            required
+          />
+
+          <label for="email">Email:</label>
+          <input
+            type="email"
+            id="email"
+            name="email"
+            placeholder="you@example.com"
+            required
+          />
+
+          <label for="favcolor">Pick a Favorite Color:</label>
+          <input type="color" id="favcolor" name="favcolor" value="#2563eb" />
+        </form>
+      </div>
+
+      <br />
+      <hr />
+
+      <div class="block button-group">
+        <button type="button" id="saveBtn" class="btn-save">
+          Save in localStorage
+        </button>
+        <button type="button" id="loadBtn" class="btn-load">
+          Load from localStorage
+        </button>
+        <button type="button" id="deleteBtn" class="btn-delete">
+          Delete one item
+        </button>
+        <button type="button" id="clearBtn" class="btn-clear">
+          Clear all localStorage
+        </button>
+      </div>
+
+      <div id="outputDisplay" class="output-box">
+        Loaded information will appear here...
+      </div>
+    </div>
+  </body>
+</html>
